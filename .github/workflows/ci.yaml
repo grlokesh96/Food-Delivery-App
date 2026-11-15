@@ -1,4 +1,4 @@
-name: DevSecOps Pipeline - Food Delivery (Scan & Build)
+name: DevSecOps Pipeline - Food Delivery (Scan & Build docker image)
 
 # ═══════════════════════════════════════════════════════════════════
 # SCAN & BUILD PIPELINE
